@@ -26,11 +26,14 @@ app_license = "mit"
 
 # include js, css files in header of desk.html
 # app_include_css = "/assets/aibizzapp/css/aibizzapp.css"
-# app_include_js = "/assets/aibizzapp/js/aibizzapp.js"
+app_include_js = "/assets/aibizzapp/js/whitelabel.js"
 
 # include js, css files in header of web template
 # web_include_css = "/assets/aibizzapp/css/aibizzapp.css"
-# web_include_js = "/assets/aibizzapp/js/aibizzapp.js"
+web_include_js = "/assets/aibizzapp/js/whitelabel_web.js"
+
+extend_bootinfo = "aibizzapp.whitelabel.extend_bootinfo"
+update_website_context = "aibizzapp.whitelabel.update_website_context"
 
 # include custom scss in every website theme (without file extension ".scss")
 # website_theme_scss = "aibizzapp/public/scss/website"
