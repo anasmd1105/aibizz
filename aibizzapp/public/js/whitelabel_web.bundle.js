@@ -4,7 +4,11 @@
     const replace_text = function (text) {
         if (!text) return text;
         if (typeof text !== "string") return text;
-        return text.replace(/ERPNext/g, "AiBizzApp").replace(/Frappe/g, "AiBizzApp");
+        return text
+            .replace(/Frappe Framework/g, "AiBizz Hub Framework")
+            .replace(/ERPNext Framework/g, "AiBizzApp Framework")
+            .replace(/ERPNext/g, "AiBizzApp")
+            .replace(/Frappe/g, "AiBizzApp");
     };
 
     const walk_and_replace = function (element) {

@@ -10,8 +10,8 @@ def extend_bootinfo(bootinfo):
             bootinfo["sysdefaults"]["app_name"] = "AiBizzApp"
             
     # Also override default company/app name in standard strings
-    bootinfo["app_logo_url"] = ""  # Let CSS/JS handle logo or hide it if necessary
-    
+    # We shouldn't blank the logo if the user explicitly set it in Navbar Settings
+    # bootinfo["app_logo_url"] = ""  
 
 def update_website_context(context):
     """Update website context variables"""
